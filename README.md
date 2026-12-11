@@ -18,6 +18,12 @@ Sou estudante de Engenharia de Software e de Análise e Desenvolvimento de Siste
 - Atenção à **acessibilidade**: foco visível pelo teclado, texto alternativo na foto, atributo `lang` atualizado conforme o idioma e respeito a quem prefere menos animação
 - Tema claro em rosa pastel e branco
 
+## Prints de tela
+
+| Desktop | Mobile |
+|---|---|
+| ![Versão desktop do portfólio](docs/desktop.png) | ![Versão mobile do portfólio](docs/mobile.png) |
+
 ## Tecnologias
 
 | Tecnologia | Para que foi usada |
@@ -71,6 +77,13 @@ npm run dev
 
 Abra o endereço mostrado no terminal (geralmente `http://localhost:5173`).
 
+## Deploy e links de acesso
+
+| O quê | Link |
+|---|---|
+| Site publicado (Vercel) | https://meu-portfolio-eta-sage.vercel.app |
+| Repositório no GitHub | https://github.com/ThaisGeovanna/meu-portfolio |
+
 ### Outros comandos
 
 | Comando | O que faz |
@@ -105,6 +118,14 @@ Meus certificados de cursos e formações estão reunidos neste repositório:
 - GitHub: [ThaisGeovanna](https://github.com/ThaisGeovanna)
 - LinkedIn: [Thaís Geovanna](https://www.linkedin.com/in/tha%C3%ADs-geovanna/)
 - Instagram: [@thais_.gfo](https://www.instagram.com/thais_.gfo)
+
+## Reflexão: por que documentar e publicar um projeto?
+
+**Qual o impacto de ter um projeto documentado e publicado no meu portfólio?**
+Um projeto publicado é uma prova que qualquer pessoa pode abrir, testar e conferir. Em vez de dizer que sei React, eu mostro um site funcionando, com o código aberto para ser avaliado. A documentação completa isso: ela mostra que sei explicar o que construí, organizar as informações e pensar em quem vai usar ou continuar o projeto. Também me obrigou a revisar minhas decisões e a entender melhor o que fiz, o que fortalece meu aprendizado. Para quem está começando, como eu, esse conjunto transforma um estudo em evidência de capacidade.
+
+**Por que o README é a primeira coisa que um recrutador lê?**
+Porque é a porta de entrada do repositório: o GitHub o exibe automaticamente, e quem avalia muitos perfis tem pouco tempo e precisa decidir rápido se vale aprofundar. Em poucos segundos, o README responde o que é o projeto, com quais tecnologias foi feito e como rodá-lo. Um README claro sinaliza comunicação, cuidado e profissionalismo, qualidades tão importantes quanto o código. Já um repositório sem explicação obriga a pessoa a adivinhar, e muitas vezes ela simplesmente segue para o próximo.
 
 ---
 
