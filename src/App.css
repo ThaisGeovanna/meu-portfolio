@@ -1,0 +1,201 @@
+@import url("https://fonts.googleapis.com/css2?family=Young+Serif&family=Nunito+Sans:wght@400;600&display=swap");
+
+/* Variáveis: rosa pastel e branco, só tema claro */
+:root {
+  color-scheme: light;
+  --branco: #ffffff;
+  --rosa-claro: #fff0f5;
+  --rosa-pastel: #f9c9da;
+  --rosa-medio: #f2a3bf;
+  --texto: #3b2430;
+  --texto-suave: #6e5160;
+  --destaque: #b5365f;
+  --borda: #f1d3de;
+  --fonte-titulo: "Young Serif", Georgia, serif;
+  --fonte-corpo: "Nunito Sans", system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; margin: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+
+body {
+  background: var(--branco);
+  color: var(--texto);
+  font-family: var(--fonte-corpo);
+  line-height: 1.7;
+}
+
+a { color: var(--destaque); }
+a:focus-visible, button:focus-visible {
+  outline: 3px solid var(--destaque);
+  outline-offset: 3px;
+}
+
+.container {
+  max-width: 62rem;
+  margin: 0 auto;
+  padding: 0 clamp(1rem, 5vw, 2rem);
+}
+
+/* Cabeçalho */
+.cabecalho {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+  padding: 0.8rem clamp(1rem, 5vw, 4rem);
+  background: var(--branco);
+  border-bottom: 1px solid var(--borda);
+}
+.logo {
+  font-family: var(--fonte-titulo);
+  color: var(--texto);
+  text-decoration: none;
+  font-size: 1.15rem;
+}
+.cabecalho nav { display: flex; flex-wrap: wrap; gap: 0.4rem 1.25rem; }
+.cabecalho nav a { color: var(--texto-suave); text-decoration: none; }
+.cabecalho nav a:hover { color: var(--destaque); }
+
+.idiomas { display: flex; border: 1px solid var(--rosa-medio); border-radius: 2rem; overflow: hidden; }
+.idiomas button {
+  font: inherit;
+  font-weight: 600;
+  padding: 0.25rem 0.9rem;
+  border: 0;
+  background: transparent;
+  color: var(--texto);
+  cursor: pointer;
+}
+.idiomas button.ativo { background: var(--rosa-pastel); }
+
+/* Início */
+.inicio {
+  padding: clamp(4rem, 14vw, 9rem) 0 clamp(3rem, 10vw, 6rem);
+  background: var(--rosa-pastel);
+}
+.inicio h1 {
+  font-family: var(--fonte-titulo);
+  font-weight: 400;
+  font-size: clamp(2.8rem, 9vw, 5.5rem);
+  line-height: 1.05;
+}
+.cargo {
+  margin-top: 0.75rem;
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: var(--destaque);
+}
+.frase {
+  margin: 1.25rem 0 2rem;
+  max-width: 34rem;
+  font-size: 1.2rem;
+}
+
+.botao {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.8rem 1.6rem;
+  background: var(--destaque);
+  color: #fff;
+  border-radius: 0.6rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+.inicio .botao { margin-top: 0; }
+.botao:hover { background: #9d2c50; }
+
+/* Seções */
+.secao { padding: 4rem 0; }
+.secao.rosa { background: var(--rosa-claro); }
+.secao h2 {
+  font-family: var(--fonte-titulo);
+  font-weight: 400;
+  font-size: 2rem;
+  margin-bottom: 1.25rem;
+}
+.texto { max-width: 42rem; color: var(--texto-suave); margin-bottom: 1rem; }
+
+/* Projetos */
+.grade {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr));
+  gap: 1.25rem;
+}
+.cartao {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 1.5rem;
+  background: var(--branco);
+  border: 1px solid var(--borda);
+  border-radius: 0.9rem;
+}
+.cartao h3 { font-family: var(--fonte-titulo); font-weight: 400; font-size: 1.3rem; }
+.cartao p { color: var(--texto-suave); flex: 1; }
+
+/* Tags e links */
+.tags { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.tags li {
+  padding: 0.15rem 0.75rem;
+  font-size: 0.85rem;
+  background: var(--rosa-claro);
+  border: 1px solid var(--rosa-pastel);
+  border-radius: 2rem;
+  color: var(--texto);
+}
+.tags.grandes { gap: 0.6rem; }
+.tags.grandes li { font-size: 1.05rem; padding: 0.4rem 1.2rem; background: var(--rosa-pastel); border-color: var(--rosa-pastel); }
+
+.links { list-style: none; padding: 0; display: grid; gap: 0.4rem; margin-top: 1rem; }
+
+.rodape {
+  padding: 2rem;
+  text-align: center;
+  color: var(--texto-suave);
+  background: var(--rosa-claro);
+}
+
+/* Início com foto */
+.inicio-grade {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 2rem 4rem;
+}
+
+/* A moldura é o círculo: ela recorta o que sobrar da foto */
+.foto-moldura {
+  width: clamp(12rem, 28vw, 19rem);
+  align-self: start;   /* alinha a foto ao topo do bloco de texto */
+  margin-top: 1rem; /* ajuste fino: aumente para descer, diminua para subir */
+  aspect-ratio: 1 / 1;
+  border-radius: 40%;
+  overflow: hidden;
+  border: 6px solid var(--branco);
+  box-shadow: 0 0 0 2px var(--rosa-medio);
+}
+
+/* A foto fica ampliada dentro da moldura, com o rosto no centro */
+.foto {
+  display: block;
+  width: 100%;
+  height: 115%;
+  object-fit: cover;
+  object-position: center top;
+  transform: scale(1.2);        /* zoom: 1 = sem zoom */
+  transform-origin: 01% 59%;    /* ponto de ajuste: horizontal e vertical */
+}
+
+@media (max-width: 30rem) {
+  .inicio-grade { grid-template-columns: 1fr; }
+  .foto-moldura { order: -1; width: 11rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
