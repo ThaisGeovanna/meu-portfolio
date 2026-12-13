@@ -196,6 +196,40 @@ a:focus-visible, button:focus-visible {
   .foto-moldura { order: -1; width: 11rem; }
 }
 
+/* Certificados em destaque */
+.certificados-grade {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 22rem));
+  gap: 1.25rem;
+  margin: 1.5rem 0 0.5rem;
+}
+.certificado {
+  display: flex;
+  flex-direction: column;
+  background: var(--branco);
+  border: 1px solid var(--borda);
+  border-radius: 0.9rem;
+  overflow: hidden;
+}
+.certificado img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;          /* mostra o certificado inteiro, sem cortar */
+  background: var(--rosa-claro);
+  border-bottom: 1px solid var(--borda);
+}
+.certificado figcaption {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: 1rem 1.2rem;
+}
+.certificado figcaption span {
+  color: var(--texto-suave);
+  font-size: 0.9rem;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }

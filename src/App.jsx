@@ -1,5 +1,7 @@
 import { useState, useEffect } from "react";
 import "./App.css";
+import certificado1 from "./certificados/certificado1.jpg";
+import certificado2 from "./certificados/certificado2.jpg";
 import foto from "./foto.jpg";
 
 /* ============================================================
@@ -16,7 +18,24 @@ const links = {
   movimentoLeve: "https://github.com/Thiago2202/Sebrae_Supernova",
 };
 
-const habilidades = ["Python", "HTML", "JavaScript"];
+const habilidades = ["Python", "HTML", "JavaScript", "React", "CSS", "Git"];
+
+const certificadosDestaque = [
+  {
+    id: 1,
+    titulo: "Introduction to HTML, CSS, and JavaScript",
+    instituicao: "Coursera",
+    ano: "2026",
+    imagem: certificado1,
+  },
+  {
+    id: 2,
+    titulo: "Data Collection and Processing with Python",
+    instituicao: "Coursera",
+    ano: "2026",
+    imagem: certificado2,
+  },
+];
 
 /* ============================================================
    2) TEXTOS NOS DOIS IDIOMAS: o site lê daqui conforme o idioma
@@ -48,6 +67,7 @@ const textos = {
     ],
     habilidadesTitulo: "Habilidades",
     certTitulo: "Certificados",
+    certAlt: "Certificado",
     certTexto: "Reuni meus certificados de cursos e formações em tecnologia em um repositório no GitHub.",
     certBotao: "Ver todos os certificados",
     contatoTitulo: "Contato",
@@ -79,6 +99,7 @@ const textos = {
     ],
     habilidadesTitulo: "Skills",
     certTitulo: "Certificates",
+    certAlt: "Certificate",
     certTexto: "I keep my technology course and training certificates together in a GitHub repository.",
     certBotao: "View all certificates",
     contatoTitulo: "Contact",
@@ -191,6 +212,21 @@ function Certificados({ t }) {
       <div className="container">
         <h2>{t.certTitulo}</h2>
         <p className="texto">{t.certTexto}</p>
+
+        <div className="certificados-grade">
+          {certificadosDestaque.map((c) => (
+            <figure className="certificado" key={c.id}>
+              <a href={c.imagem} target="_blank" rel="noreferrer">
+                <img src={c.imagem} alt={`${t.certAlt}: ${c.titulo}`} loading="lazy" />
+              </a>
+              <figcaption>
+                <strong>{c.titulo}</strong>
+                <span>{c.instituicao} · {c.ano}</span>
+              </figcaption>
+            </figure>
+          ))}
+        </div>
+
         <a className="botao" href={links.certificados} target="_blank" rel="noreferrer">
           {t.certBotao}
         </a>
